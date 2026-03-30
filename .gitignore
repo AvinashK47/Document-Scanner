@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# IDEs / Editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output
+output/*
+!output/.gitkeep
+
+# Data (Optional to keep repo light, but let's keep it so user can upload a sample)
