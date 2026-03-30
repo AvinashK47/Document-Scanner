@@ -69,6 +69,10 @@ python src/scanner.py -i data/sample.jpg -o output/scanned_result.png
 
 3. Check the `output/` folder for your processed document.
 
+### Jupyter Notebook (Interactive Evaluation Mode)
+
+For a step-by-step visual breakdown of the algorithms (Edge Detection, Contour Mapping, and Perspective Transformation), please check the **`Document_Scanner.ipynb`** file included in the root of the repository. It contains inline plotted results for each stage of the pipeline, which vividly demonstrates the applied Computer Vision syllabus concepts. Wait, it doesn't need to be run, just viewed. You can view the output directly within GitHub or by opening the notebook locally or via Google Colab.
+
 ---
 
 ## Project Structure

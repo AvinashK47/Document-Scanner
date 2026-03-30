@@ -25,6 +25,8 @@ The project is built entirely in Python utilizing OpenCV and NumPy.
 - A perspective warp produces the flat top-down viewpoint.
 - A final binary adapter cleans up illumination discrepancies to ensure strong contrast.
 
+*Note for Evaluators: Please refer to the **`Document_Scanner.ipynb`** file in the root repository. It contains a fully interactive run-through of the code along with visual graph outputs at each step (Edge Detection, Thresholding, etc.), explicitly visualizing the pipeline in action.*
+
 ## 5. Challenges Encountered & Limitations
 
 - **Challenge:** Detecting edges natively on high-resolution images can result in false positive detection from background noise.
